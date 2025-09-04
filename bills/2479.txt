@@ -1,0 +1,14 @@
+	Welcome  Sakshi's Reatil
+
+ Bill Number :2479 
+ Customer Name :sakshi 
+ Phone Number : 123467 
+======================================
+ Products		QTY		Price
+======================================
+ Bath Soap		1		40
+ Face Cream		9		1080
+--------------------------------------
+ Cosmetic Tax			Rs. 112.0
+ Total Bill			 Rs. 1232.0
+--------------------------------------

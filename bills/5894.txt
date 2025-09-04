@@ -1,0 +1,30 @@
+	Welcome  Sakshi's Reatil
+
+ Bill Number :5894 
+ Customer Name :vipin 
+ Phone Number : 90867876756 
+======================================
+ Products		QTY		Price
+======================================
+ Bath Soap		12		480
+ Face Cream		4		480
+ Face Wash		1		80
+ Spray		1		180
+ Hair Gel		2		380
+ Body Lotion		3		600
+ Rice		5		400
+ Food Oil		3		540
+ Lentils		3		240
+ Wheat		7		1680\Sugar		8		400
+ Tea		2		300
+ Pepsi		1		75
+ Footi		1		60
+ Sprite		1		70
+ Thums-up		1		45\Coca-Cola		1		80
+ Appy-Fizz		1		55
+--------------------------------------
+ Cosmetic Tax			Rs. 220.0
+ Grocery Tax			Rs. 178.0
+ Cold Dink Tax			Rs. 19.25
+ Total Bill			 Rs. 6562.25
+--------------------------------------
